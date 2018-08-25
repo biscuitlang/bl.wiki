@@ -132,6 +132,7 @@ Example:
 
 	  op = &mul; // take pointer to 'mul' local function
 	  b := op(1, 2);
+	  return 0;
 	};
 		
 ## Structs
@@ -200,3 +201,30 @@ Example:
 	  
 	  return 0;
 	};
+	
+## Loops
+### Loop
+Simple loop without explicit break expression (can be used like replacment for well known `while true {}`.
+
+Example:
+
+	...
+	i := 0;
+	loop {
+	  if i > 10 { 
+	    break;  // break loop here
+	  } else {
+	    i = i + 1;
+	    continue; // not necessary
+	  }
+	};
+
+### While
+
+Example:
+
+	...
+	i := 0;
+	while i > 10 {
+	  i = i + 1;
+	}
