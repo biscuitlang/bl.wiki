@@ -30,7 +30,7 @@ Example:
 	  };
 	  
 	  // local variable
-	  op *fn (s32, s32) s32 = null;
+	  op *fn (s32, s32) s32 := null;
 
 	  op = &add; // take pointer to 'add' local function
 	  a := op(1, 2);
