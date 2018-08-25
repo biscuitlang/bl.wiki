@@ -1,3 +1,5 @@
+Compiler executable can be called with this arguments:
+
 ```
 -ast-dump     Print out ast.
 -lex-dump     Print tokens.
