@@ -1,2 +1,1 @@
-Contact: <biscuitlang@gmail.com>
-Author: Martin Dorazil 2018
+Martin Dorazil 2018, <biscuitlang@gmail.com>
