@@ -45,18 +45,6 @@ cmake --build . --config Release
 
 4) Add `bl/api` and `bl/bin/Release` into the system PATH.
 
-## Road map
-* 0.3.2 
-  - full support of one dimensional arrays
-  - #run directive (execution in compile time)
-  - for loops and ranged loops
-  - better error reporting
-
-## Change log
-* 0.3.1 - fixed checker bugs, improved api with platform depend scripts
-* 0.3.0 - syntax changes
-* 0.2.0 - pre alpha basic language with lot of bugs :)
-
 ## Syntax highlighting
 ### Emacs
 Emacs mode for biscuit can be found in `syntax/bl-mode.el`.
@@ -69,5 +57,15 @@ Instalation:
 (require 'bl-mode)
 ```
 
-	
-	
+## Road map
+* 0.3.2 
+  - full support of one dimensional arrays
+  - #run directive (execution in compile time)
+  - for loops and ranged loops
+  - better error reporting
+
+## Change log
+* 0.3.1 - fixed checker bugs, improved api with platform depend scripts
+* 0.3.0 - syntax changes
+* 0.2.0 - pre alpha basic language with lot of bugs :)
+
