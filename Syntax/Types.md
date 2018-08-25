@@ -1,0 +1,31 @@
+## Fundamental types
+Basic data types integrated into compiler.
+
+| Name | Size | Value           |
+|------|------|-----------------|
+| char | 1B   | character |
+| s8   | 1B   | signed number   |
+| s16  | 2B   | signed number   |
+| s32  | 4B   | signed number   |
+| s64  | 8B   | signed number   |
+| u8   | 1B   | unsigned number |
+| u16  | 2B   | unsigned number |
+| u32  | 4B   | unsigned number |
+| u64  | 8B   | unsigned number |
+| f32  | 4B   | floating-point number |
+| f64  | 8B   | floating-point number |
+| string | 8B   | pointer to string |
+| bool | 1b   | true/false |
+| size_t | arch-depend (4/8B)   | unsigned number |
+
+## Pointer types
+Pointer types keeps similar syntax to C.
+
+Example:
+	
+	...
+	data := 666;
+	data_ptr *s32 := &data; // taking pointer to 'data'
+	data_ptr2 := &data;     // taking pointer to 'data'
+	data_copy := *data_ptr; // dereferencing of 'data_ptr' pointer
+	data_ptr = null;        // setting 'data_ptr' to null
