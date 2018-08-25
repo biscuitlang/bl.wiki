@@ -44,3 +44,8 @@ cmake --build . --config Release
 ```
 
 4) Add `bl/api` and `bl/bin/Release` into the system PATH.
+
+## Change log
+* 0.3.1 - fixed checker bugs, improved api with platform depend scripts
+* 0.3.0 - syntax changes
+* 0.2.0 - pre alpha basic language with lot of bugs :)
