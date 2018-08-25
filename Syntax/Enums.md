@@ -1,5 +1,5 @@
 Enums can be used for grouping constants into one explicit namespace. 
-All constants grouped in enum must be constants of the same type. Currently integer tyoes are supported for enums (`size_t, s8, s16, s32, s64, u8, u16, u32, u64`). When base type of an enum is not specified explicitly, `s32` will be used by default.
+All constants grouped in enum must be constants of the same type. Currently only integer types are supported for enums (`size_t, s8, s16, s32, s64, u8, u16, u32, u64`). When base type of an enum is not specified explicitly, `s32` will be used by default.
 
 
 Example:
