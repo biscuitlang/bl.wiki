@@ -18,7 +18,7 @@ The Biscuit Language is a simple compiled programming language using LLVM backen
 2) Install LLVM dev packages.
 3) Download and compile bl.
 
-```
+```bash
 git clone https://github.com/travisdoor/bl.git
 cd bl
 mkdir build
@@ -34,7 +34,7 @@ make
 2) Compile LLVM ([instructions](https://llvm.org/docs/GettingStartedVS.html)).
 3) Download and compile bl.
 
-```
+```batch
 git clone https://github.com/travisdoor/bl.git
 cd bl
 mkdir build
@@ -56,3 +56,18 @@ cmake --build . --config Release
 * 0.3.1 - fixed checker bugs, improved api with platform depend scripts
 * 0.3.0 - syntax changes
 * 0.2.0 - pre alpha basic language with lot of bugs :)
+
+## Syntax highlighting
+### Emacs
+Emacs mode for biscuit can be found in `syntax/bl-mode.el`.
+
+Instalation:
+1) Copy `syntax/bl-mode.el` into `~/.emacs.d/biscuit` folder
+2) Add fallowing lines into your Emacs config file.
+```lisp
+(add-to-list 'load-path "~/.emacs.d/biscuit")
+(require 'bl-mode)
+```
+
+	
+	
