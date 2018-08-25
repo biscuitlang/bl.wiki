@@ -1,4 +1,4 @@
-Compiler executable can be called with this arguments:
+Compiler executable can be called with these arguments:
 
 ```
 -ast-dump     Print out ast.
