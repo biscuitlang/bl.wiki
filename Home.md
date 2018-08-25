@@ -1,1 +1,46 @@
-Welcome to the bl wiki!
+Welcome to the Biscuit Language wiki page.
+
+## Introduction
+
+The Biscuit Language is a simple programming language using LLVM backend implemented in C. Language syntax and all it's features are still in development and not ready for "real" use yet.
+
+## Instalation from source code
+
+### Requirements
+* git
+* CMake
+* LLVM
+* [bobject](https://github.com/travisdoor/bobject)
+* GCC/CLANG/Visual Studio compiler
+
+### MacOS and Linux
+1) Install bobject from [here](https://github.com/travisdoor/bobject).
+2) Install LLVM dev packages.
+3) Download and compile bl.
+
+```
+git clone https://github.com/travisdoor/bl.git
+cd bl
+mkdir build
+cd build
+cmake ..
+make
+```
+
+4) Add `bl/api` and `bl/bin` into the system PATH.
+
+### Windows
+1) Install bobject from [here](https://github.com/travisdoor/bobject).
+2) Compile LLVM ([instructions](https://llvm.org/docs/GettingStartedVS.html)).
+3) Download and compile bl.
+
+```
+git clone https://github.com/travisdoor/bl.git
+cd bl
+mkdir build
+cd build
+cmake .. -G "Visual Studio 15 Win64" -DLLVM_PATH:STRING="path/to/LLVM"
+cmake --build . --config Release
+```
+
+4) Add `bl/api` and `bl/bin/Release` into the system PATH.
