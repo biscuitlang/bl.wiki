@@ -14,9 +14,9 @@ Example of declaration and calling an external function:
 	};
 	
 	/*
-	 * #link preprocessor directive tells to the compiler which libraries must be linked
-	 * by linker later. This is kind of temporary solution for now. Here we use -lSDL2 flag
-	 * passed to ld on unix platforms.
+	 * #link preprocessor directive tells to the compiler which libraries 
+	 * must be linked by linker later. This is kind of temporary solution 
+	 * for now. Here we use -lSDL2 flag passed to ld on unix platforms.
 	 */
 	#link "SDL2" 
 	
