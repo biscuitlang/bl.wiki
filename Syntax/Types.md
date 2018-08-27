@@ -33,6 +33,8 @@ Example:
 
 ## Array types
 Arrays can be declared with number of elements after type name `<typename> [N]`. Only one dimensional arrays are supported for now.
+Array size is bound to the array reference and can be accessed via `some_array.count` (this does not affect total size of array object, 
+arrays keeps same size like C arrays).
 
 Example:
 
