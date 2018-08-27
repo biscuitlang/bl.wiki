@@ -29,3 +29,14 @@ Example:
 	data_ptr2 := &data;     // taking pointer to 'data'
 	data_copy := *data_ptr; // dereferencing of 'data_ptr' pointer
 	data_ptr = null;        // setting 'data_ptr' to null
+	...
+
+## Array types
+Arrays can be declared with number of elements after type name `[N]`. Only one dimensional array are supported for now.
+
+Example:
+
+	...
+	arr s32[666];
+	arr[0] = 10;
+	...
