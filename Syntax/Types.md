@@ -32,7 +32,7 @@ Example:
 	...
 
 ## Array types
-Arrays can be declared with number of elements after type name `[N]`. Only one dimensional array are supported for now.
+Arrays can be declared with number of elements after type name `<typename> [N]`. Only one dimensional arrays are supported for now.
 
 Example:
 
