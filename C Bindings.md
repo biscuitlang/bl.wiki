@@ -4,28 +4,29 @@ The Biscuit code can use any libraries written in C with propper interface imple
 
 Example of declaration and calling an external function:
 
-	/* function from standard C runtime (linked by default) */
-	puts fn (string) : extern;
-	
-	/* call puts like a normal function */
-	main : fn () s32 {
-	  puts("hello!");
-	  return 0;
-	};
-	
-	/*
-	 * #link preprocessor directive tells to the compiler which libraries 
-	 * must be linked by linker later. This is kind of temporary solution 
-	 * for now. Here we use -lSDL2 flag passed to ld on unix platforms.
-	 */
-	#link "SDL2" 
-	
-	/* external function in SDL2 shared library. */
-	SDL_Init fn (u32) s32 : extern;
+```rust
+/* function from standard C runtime (linked by default) */
+puts fn (string) : extern;
 
-	/* call SDL_Init like a normal function */
-	main : fn () s32 {
-	  SDL_Init();
-	  return 0;
-	};
-	
+/* call puts like a normal function */
+main : fn () s32 {
+  puts("hello!");
+  return 0;
+};
+
+/*
+ * #link preprocessor directive tells to the compiler which libraries 
+ * must be linked by linker later. This is kind of temporary solution 
+ * for now. Here we use -lSDL2 flag passed to ld on unix platforms.
+ */
+#link "SDL2" 
+
+/* external function in SDL2 shared library. */
+SDL_Init fn (u32) s32 : extern;
+
+/* call SDL_Init like a normal function */
+main : fn () s32 {
+  SDL_Init();
+  return 0;
+};
+```

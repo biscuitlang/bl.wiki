@@ -23,13 +23,15 @@ Pointer types keeps similar syntax to C.
 
 Example:
 	
-	...
-	data := 666;
-	data_ptr *s32 := &data; // taking pointer to 'data'
-	data_ptr2 := &data;     // taking pointer to 'data'
-	data_copy := *data_ptr; // dereferencing of 'data_ptr' pointer
-	data_ptr = null;        // setting 'data_ptr' to null
-	...
+```rust
+...
+data := 666;
+data_ptr *s32 := &data; // taking pointer to 'data'
+data_ptr2 := &data;     // taking pointer to 'data'
+data_copy := *data_ptr; // dereferencing of 'data_ptr' pointer
+data_ptr = null;        // setting 'data_ptr' to null
+...
+```
 
 ## Array types
 Arrays can be declared with number of elements after type name `<typename> [N]`. Only one dimensional arrays are supported for now.
@@ -38,7 +40,9 @@ arrays keeps same size like C arrays).
 
 Example:
 
-	...
-	arr s32[666];
-	arr[0] = 10;
-	...
+```rust
+...
+arr s32[666];
+arr[0] = 10;
+...
+```

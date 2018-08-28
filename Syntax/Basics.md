@@ -17,18 +17,20 @@ Mutability of declared entity is described by binding symbols after declaration 
 
 Examples:
 		
-	// simple variables
-	foo i32;            // declare mutable integer
-	foo i32 := 0;       // declare and initialize to 0
-	foo i32 : 20; 	    // declare immutable constant
-	foo : 20;           // same like previous
+```rust
+// simple variables
+foo i32;            // declare mutable integer
+foo i32 := 0;       // declare and initialize to 0
+foo i32 : 20; 	    // declare immutable constant
+foo : 20;           // same like previous
 
-	// struct
-	Foo : struct {
-	  i i32,
-	  j i32
-	};
+// struct
+Foo : struct {
+  i i32,
+  j i32
+};
 
-	// function
-	main : fn () i32 {
-	};
+// function
+main : fn () i32 {
+};
+```
