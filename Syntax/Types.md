@@ -43,6 +43,13 @@ Example:
 ```rust
 ...
 arr s32[666];
-arr[0] = 10;
+
+i := 0;
+while i < arr.count {
+  arr[i] = i;
+  i = i + 1;
+}
 ...
 ```
+
+
