@@ -1,6 +1,7 @@
 * [Home](https://github.com/travisdoor/bl/wiki)
 * Syntax
   * [Basics](https://github.com/travisdoor/bl/wiki/Basics) 
+  * [Buildins](https://github.com/travisdoor/bl/wiki/Buildins) 
   * [Types](https://github.com/travisdoor/bl/wiki/Types) 
   * [Immutables](https://github.com/travisdoor/bl/wiki/Immutables) 
   * [Mutables](https://github.com/travisdoor/bl/wiki/Mutables) 

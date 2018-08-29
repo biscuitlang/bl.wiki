@@ -33,7 +33,7 @@ data_ptr = null;        // setting 'data_ptr' to null
 ...
 ```
 
-## Array types
+## Array types (since 0.3.2)
 Arrays can be declared with number of elements after type name `<typename> [N]`. Only one dimensional arrays are supported for now.
 Array size is bound to the array reference and can be accessed via `some_array.count` (this does not affect total size of array object, 
 arrays keeps same size like C arrays).
