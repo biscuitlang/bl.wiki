@@ -82,7 +82,7 @@ main : fn () s32 {
 
 Compiler will create implicit casts between following types: 
 - `s8, s16, s32, s64, u8, u16, u32, u64, size_t`
-- `void` vs any pointer type
-- `*char` and `string` (this is temporary solution, will be replaced in future)
+- `*void` vs any pointer type
+- `*char` vs `string` (this is temporary solution, will be replaced in future)
 
 
