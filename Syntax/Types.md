@@ -52,4 +52,29 @@ while i < arr.count {
 ...
 ```
 
+## Cast
+Type casting is similar to C except we must introduce destination type with `cast` keyword (`cast(<type>) <expression>`).
+
+```rust
+Foo : struct {
+  i s32
+};
+
+Bar : struct {
+  j s32
+};
+
+main : fn () s32 {
+  foo Foo;
+  bar_ptr := cast(*Bar) &foo;
+  bar_ptr->j = 10;
+  return 0;
+};
+```
+
+Compiler will create implicit casts between following types: 
+- `s8, s16, s32, s64, u8, u16, u32, u64, size_t`
+- `void` vs any pointer type
+- `*char` and `string` (this is temporary solution, will be replaced in future)
+
 
