@@ -1,4 +1,6 @@
 ## Fundamental types
+##### since: 0.3.1
+
 Basic data types integrated into compiler.
 
 | Name | Size | Value           |
@@ -19,6 +21,8 @@ Basic data types integrated into compiler.
 | size_t | arch-depend (4/8B)   | unsigned number |
 
 ## Pointer types
+##### since: 0.3.1
+
 Pointer types keeps similar syntax to C.
 
 Example:
@@ -33,7 +37,9 @@ data_ptr = null;        // setting 'data_ptr' to null
 ...
 ```
 
-## Array types (since 0.3.2)
+## Array types 
+##### since: 0.3.2
+
 Arrays can be declared with number of elements after type name `<typename> [N]`. Only one dimensional arrays are supported for now.
 Array size is bound to the array reference and can be accessed via `some_array.count` (this does not affect total size of array object, 
 arrays keeps same size like C arrays).
@@ -53,6 +59,8 @@ while i < arr.count {
 ```
 
 ## Cast
+##### since: 0.3.1
+
 Type casting is similar to C except we must introduce destination type with `cast` keyword (`cast(<type>) <expression>`).
 
 ```rust
