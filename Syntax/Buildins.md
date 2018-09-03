@@ -38,7 +38,7 @@ Get size of entity in bytes.
 
 ```rust
 ... 
-a : = sizeof(s32);
+a := sizeof(s32);
 ...
 
 ```
