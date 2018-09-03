@@ -43,3 +43,6 @@ main : fn () s32 {
   return 0;
 };
 ```
+
+## Compile-time function
+Calling functions in compile time is possible with `#run` preprocesor (more information [here](https://github.com/travisdoor/bl/wiki/Buildins))
