@@ -14,7 +14,8 @@ Add shared library.
 #link "SDL2"
 ```
 
-## #run (since 0.3.2)
+## #run 
+#### since 0.3.2
 
 Execute function in compile time. Methods called only in compile time will not be included into final binary produced by compiler. Result of function call (if there is one) will be replaced with propper constant in runtime.
 
