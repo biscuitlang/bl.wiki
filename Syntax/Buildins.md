@@ -32,11 +32,13 @@ main : fn () s32 {
 };
 ```
 
-##sizeof
+## sizeof
 
-    Get size of entity in bytes.
+Get size of entity in bytes.
 
-```rust... a : = sizeof(s32);
+```rust
+... 
+a : = sizeof(s32);
 ...
 
 ```
