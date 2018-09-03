@@ -16,7 +16,7 @@ Add shared library.
 
 ## #run (since 0.3.2)
 
-Execute function in compile time.
+Execute function in compile time. Methods called only in compile time will not be included into final binary produced by compiler. Result of function call (if there is one) will be replaced with propper constant in runtime.
 
 ```rust
 #load "libc.bl"
@@ -31,13 +31,11 @@ main : fn () s32 {
 };
 ```
 
-## sizeof
+##sizeof
 
-Get size of entity in bytes.
+    Get size of entity in bytes.
 
-```rust
-...
-a := sizeof(s32);
+```rust... a : = sizeof(s32);
 ...
 
 ```
