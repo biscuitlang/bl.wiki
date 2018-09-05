@@ -20,7 +20,7 @@ Add shared library.
 Execute function in compile time. Methods called only in compile time will not be included into final binary produced by compiler. 
 Result of function call (if there is one) will be replaced with propper constant in runtime. Methods called in compile time
 cannot take arguments (for now) and can return only fundamental types `void, u8, u16, u32, u64, s8, s16, s32, s64, size_t, char`.
-
+Returning pointers to any data does not make sense here because any allocation done in compile time does not exist in runtime later.
 ```rust
 #load "libc.bl"
 
