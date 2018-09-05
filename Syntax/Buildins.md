@@ -17,7 +17,9 @@ Add shared library.
 ## #run 
 #### since 0.3.2
 
-Execute function in compile time. Methods called only in compile time will not be included into final binary produced by compiler. Result of function call (if there is one) will be replaced with propper constant in runtime.
+Execute function in compile time. Methods called only in compile time will not be included into final binary produced by compiler. 
+Result of function call (if there is one) will be replaced with propper constant in runtime. Methods called in compile time
+cannot take arguments (for now) and can return only fundamental types `void, u8, u16, u32, u64, s8, s16, s32, s64, size_t, char`.
 
 ```rust
 #load "libc.bl"
@@ -31,6 +33,7 @@ main : fn () s32 {
   return EXIT_SUCCESS;
 };
 ```
+
 
 ## sizeof
 
