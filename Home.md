@@ -3,6 +3,16 @@ Welcome to the Biscuit Language wiki page.
 ## Introduction
 
 The Biscuit Language is a simple compiled programming language using LLVM backend implemented in C. Language syntax and all it's features are still in development and not ready for "real" use yet.
+Biscuit is designed to be *simple*, *fast* and *explicit*.
+
+### Goals
+- manual memory management
+- pointers
+- no exceptions
+- no symbol visibility (public/private)
+- fast compilation
+- compile-time execution
+- no OOP 
 
 ## Instalation from source code
 
