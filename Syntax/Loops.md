@@ -35,3 +35,18 @@ For loops in Biscuit has following syntax:
 
 `for <iter> in <from_expr> .. <to_expr> [by <step_expr>] {}`.
 
+Example:
+
+```rust
+...
+// iterates from 0 to 9 by 1
+for i in 0 .. 10 {
+  // use i
+}
+
+// iterates from 0 to 9 by 2
+for i in 0 .. 10 by 2 {
+  // use i
+}
+...
+```
