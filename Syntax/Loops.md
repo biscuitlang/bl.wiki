@@ -31,5 +31,7 @@ while i > 10 {
 ## For
 ##### since: 0.3.2
 
-For loops in Biscuit has following syntax: `for <iter> in <from_expr> .. <to_expr> [by <step_expr>] {}`.
+For loops in Biscuit has following syntax: 
+
+`for <iter> in <from_expr> .. <to_expr> [by <step_expr>] {}`.
 
