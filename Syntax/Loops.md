@@ -1,4 +1,3 @@
-## Loops
 ##### since: 0.3.2
 Biscuit has only one construct used for loops introduced with keyword `loop`. Loops can be interrupted with `break` and rest of the body can be skipped with `continue`.
 
