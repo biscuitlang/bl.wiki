@@ -1,52 +1,25 @@
-## Loop
-Simple loop without explicit break expression (can be used like replacment for well known `while true {}`.
+## Loops
+##### since: 0.3.2
+Biscuit has only one construct used for loops introduced with keyword `loop`. Loops can be interrupted with `break` and rest of the body can be skipped with `continue`.
 
-Example:
+Examples:
 
 ```rust
-...
-i := 0;
+// representation of 'endless' loop
 loop {
-  if i > 10 { 
-    break;  // break loop here
-  } else {
-    i = i + 1;
-    continue; // not necessary
-  }
-};
-```
+  // do something amazing here
+}
 
-## While
-
-Example:
-
-```rust
-...
+// conditional loop
 i := 0;
-while i > 10 {
+loop i < 10 {
   i = i + 1;
 }
+
+// 'for' loop with classical C-like syntax
+// loop [declaration]; [condition]; [increment] {}
+loop i := 0; i < 10; i = i + 1 {
+  // do something amazing here
+}
 ```
 
-## For
-##### since: 0.3.2
-
-For loops in Biscuit has following syntax: 
-
-`for <iter> in <from_expr> .. <to_expr> [by <step_expr>] {}`.
-
-Example:
-
-```rust
-...
-// iterates from 0 to 9 by 1
-for i in 0 .. 10 {
-  // use i
-}
-
-// iterates from 0 to 9 by 2
-for i in 0 .. 10 by 2 {
-  // use i
-}
-...
-```
