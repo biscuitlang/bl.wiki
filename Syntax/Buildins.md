@@ -14,6 +14,11 @@ Add shared library.
 #link "SDL2"
 ```
 
+## #extern
+#### since 0.3.1
+
+External declaration.
+
 ## #run 
 #### since 0.3.2
 
@@ -44,4 +49,25 @@ Get size of entity in bytes.
 a := sizeof(s32);
 ...
 
+```
+
+## assert
+#### since 0.3.2
+
+```rust
+assert(<expression>);
+```
+
+## abort
+#### since 0.3.2
+
+```rust
+abort();
+```
+
+## exit
+#### since 0.3.2
+
+```rust
+exit(<state>);
 ```
