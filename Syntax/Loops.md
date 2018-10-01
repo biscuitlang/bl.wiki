@@ -11,13 +11,13 @@ loop {
 
 // conditional loop
 i := 0;
-loop i < 10 {
+loop (i < 10) {
   i = i + 1;
 }
 
 // 'for' loop with classical C-like syntax
-// loop [declaration]; [condition]; [increment] {}
-loop i := 0; i < 10; i = i + 1 {
+// loop ([declaration]; [condition]; [increment]) {}
+loop (i := 0; i < 10; i = i + 1) {
   // do something amazing here
 }
 ```
