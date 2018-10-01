@@ -18,7 +18,7 @@ Basic data types integrated into compiler.
 | f64  | 8B   | floating-point number |
 | string | 8B   | pointer to string |
 | bool | 1b   | true/false |
-| size_t | arch-depend (4/8B)   | unsigned number |
+| usize | arch-depend (4/8B)   | unsigned number |
 
 ## Pointer types
 ##### since: 0.3.1
@@ -51,7 +51,7 @@ Example:
 arr s32[666];
 
 i := 0;
-while i < arr.count {
+loop (i < arr.count) {
   arr[i] = i;
   i = i + 1;
 }
@@ -81,7 +81,7 @@ main : fn () s32 {
 ```
 
 Compiler will create implicit casts between following types: 
-- `s8, s16, s32, s64, u8, u16, u32, u64, size_t`
+- `s8, s16, s32, s64, u8, u16, u32, u64, usize`
 - `*void` vs any pointer type
 - `*char` vs `string` (this is temporary solution, will be replaced in future)
 
