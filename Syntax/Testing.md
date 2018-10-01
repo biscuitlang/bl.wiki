@@ -23,7 +23,7 @@ main : fn () s32 {
 };
 ```
 
-```bash
+```console
 $ blc -no-bin -run-tests test.bl
 compiler version: 0.3.2
 compile assembly: test
