@@ -15,3 +15,15 @@ Foo : struct {
   bar u8
 };
 ```
+
+Structures can be initialized by inline initializer `<type> { .<member> = <expr>, ... }`. All
+members of the structure must be initialized.
+
+```rust
+Foo struct {
+  i s32,
+  j s32
+};
+
+foo := Foo { .i = 10, .j = 20 };
+```
