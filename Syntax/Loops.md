@@ -17,7 +17,7 @@ loop (i < 10) {
 
 // 'for' loop with classical C-like syntax
 // loop ([declaration]; [condition]; [increment]) {}
-loop (i := 0; i < 10; i = i + 1) {
+loop (i := 0; i < 10; i += 1) {
   // do something amazing here
 }
 ```
