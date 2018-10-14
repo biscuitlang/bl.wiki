@@ -40,18 +40,17 @@ data_ptr = null;        // setting 'data_ptr' to null
 ## Array types 
 ##### since: 0.3.2
 
-Arrays can be declared with number of elements after type name `<typename> [N]`. Only one dimensional arrays are supported for now.
-Array size is bound to the array reference and can be accessed via `some_array.count` (this does not affect total size of array object, 
+Arrays can be declared with number of elements after type name `[N] <typename>`. Only one dimensional arrays are supported for now.
+Array size is bound to the array reference and can be accessed via `some_array.len` (this does not affect total size of array object, 
 arrays keeps same size like C arrays).
 
 Example:
 
 ```rust
 ...
-arr s32[666];
+arr [666] s32;
 
-i := 0;
-while i < arr.count {
+loop (i usize := 0; i < arr.len; i += 1) {
   arr[i] = i;
   i = i + 1;
 }
@@ -75,13 +74,12 @@ Bar : struct {
 main : fn () s32 {
   foo Foo;
   bar_ptr := cast(*Bar) &foo;
-  bar_ptr->j = 10;
+  bar_ptr.j = 10;
   return 0;
 };
 ```
 
 Compiler will create implicit casts between following types: 
-- `s8, s16, s32, s64, u8, u16, u32, u64, size_t`
 - `*void` vs any pointer type
 - `*char` vs `string` (this is temporary solution, will be replaced in future)
 
