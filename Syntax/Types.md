@@ -50,7 +50,6 @@ Example:
 ...
 arr [666] s32;
 
-<<<<<<< HEAD
 loop (i usize := 0; i < arr.len; i += 1) {
   arr[i] = i;
   i = i + 1;
