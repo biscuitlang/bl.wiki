@@ -1,11 +1,11 @@
-Structures are same like in C for example, they are also immutable with type `struct {[members]}`.
+Structures are same like in C for example, they are also immutable with type `type`.
 
 Example:
 
 ```rust
 <name> [type] : <value>; 	// immutable declaration
 
-Foo struct {s32, u8} : struct {
+Foo type : struct {
   foo s32,
   bar u8
 };
