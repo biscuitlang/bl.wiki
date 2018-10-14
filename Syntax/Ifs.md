@@ -1,7 +1,7 @@
 Example:
 
 ```rust
-if <expression> { 
+if (<expression>) { 
   ...
 } else {
   ...
@@ -10,7 +10,7 @@ if <expression> {
 main : fn () s32 {
   a := 10;
   
-  if a > 0 {
+  if (a > 0) {
     return a;
   }
   

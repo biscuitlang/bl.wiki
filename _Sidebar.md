@@ -11,5 +11,6 @@
   * [Enums](https://github.com/travisdoor/bl/wiki/Enums) 
   * [Ifs](https://github.com/travisdoor/bl/wiki/Ifs) 
   * [Loops](https://github.com/travisdoor/bl/wiki/Loops) 
+  * [Testing](https://github.com/travisdoor/bl/wiki/Testing) 
 * [C Bindings](https://github.com/travisdoor/bl/wiki/C-Bindings)
 * [Command Line Arguments](https://github.com/travisdoor/bl/wiki/Command-Line-Arguments)

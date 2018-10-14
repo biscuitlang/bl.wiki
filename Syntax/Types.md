@@ -18,7 +18,7 @@ Basic data types integrated into compiler.
 | f64  | 8B   | floating-point number |
 | string | 8B   | pointer to string |
 | bool | 1b   | true/false |
-| size_t | arch-depend (4/8B)   | unsigned number |
+| usize | arch-depend (4/8B)   | unsigned number |
 
 ## Pointer types
 ##### since: 0.3.1
@@ -50,6 +50,7 @@ Example:
 ...
 arr [666] s32;
 
+<<<<<<< HEAD
 loop (i usize := 0; i < arr.len; i += 1) {
   arr[i] = i;
   i = i + 1;
