@@ -1,1 +1,0 @@
-Martin Dorazil 2018, <biscuitlang@gmail.com>
