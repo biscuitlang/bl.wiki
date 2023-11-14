@@ -37,7 +37,7 @@ The following table contains a list of top-level directories in the project root
 While most of the common patterns might be obvious just by looking at the code, I want to highlight some of them:
 
 * Use good old snake-case (even for types).
-* For types as `int, char, unsigned int, ...` use typedefs in `src/basic_types.h` so `s32, s8, u32, ...`.
+* For types as `int, unsigned int, ...` use typedefs in `src/basic_types.h` so `s32, u32, ...`. The only exception is `char*` for C strings.
 * We use old-fashioned C namespaces for structs and enums; typedefs are used only in some cases for commonly used basic structures like `str_t`. See the following example:
 ```c
 struct my_structure {
