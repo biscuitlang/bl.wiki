@@ -67,7 +67,7 @@ Each commit message should contain an introduction line with [compiler] or [API]
 ```
 [compiler] Fix failing Linux build.
 
-Fix CMakeSetup for the Linux.
+Fix CMakeSetup for Linux.
 Fix missing includes.
 ```
 
