@@ -60,6 +60,17 @@ void do_something(struct my_structure *my_structure) {}
 ## BL
 No strict rules are defined; follow the style of already existing code. Note that this section might be updated in the future.
 
+# Commits
+
+Each commit message should contain an introduction line with [compiler] or [API] tag followed by a short description. In case there are more things to be mentioned in the message, leave an empty line after the introduction and list all other notes below.
+
+```
+[compiler] Fix failing Linux build.
+
+Fix CMakeSetup for the Linux.
+Fix missing includes.
+```
+
 # Testing
 
 * Each created merge request is supposed to pass all tests on (Windows, Linux, and Mac).
