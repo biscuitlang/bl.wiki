@@ -49,9 +49,11 @@ struct my_structure {
 void do_something(struct my_structure *my_structure) {}
 ```
 * Types (defined using `typedef` are supposed to use `_t` suffix in the name (e.g. `str_buf_t`).
-* Use forward declarations as possible.
+* Use forward declarations if possible.
+* Each report printed by the compiler should start with a capital letter.
+* Write meaningful error messages giving some hit on what is wrong. `Cannot create file 'XY'.` vs `Cannot initialize a new project, file `XY` already exists.`
 
-### Some Hints
+### Hints
 
 * Before you start implementing a new utility function, please look into `src/common.h`; there might already be one implemented for you.
 * Most code editors have plugins for the `clang-format` (e.g. to invoke it on each save).
