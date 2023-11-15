@@ -51,7 +51,7 @@ void do_something(struct my_structure *my_structure) {}
 * Types (defined using `typedef` are supposed to use `_t` suffix in the name (e.g. `str_buf_t`).
 * Use forward declarations if possible.
 * Each report printed by the compiler should start with a capital letter.
-* Write meaningful error messages giving some hit on what is wrong. `Cannot create file 'XY'.` vs `Cannot initialize a new project, file `XY` already exists.`
+* Write meaningful error messages giving some hit on what is wrong. `Cannot create file 'XY'.` vs `Cannot initialize a new project, file 'XY' already exists.`
 
 ### Hints
 
